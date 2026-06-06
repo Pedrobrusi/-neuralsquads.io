@@ -1,0 +1,119 @@
+name: Traffic Masters
+version: 1.0.0
+description: 16 especialistas em tráfego pago e aquisição de clientes
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: traffic
+
+orchestrator: traffic-chief
+
+agents:
+  - id: traffic-chief
+    file: agents/traffic-chief.md
+    role: orchestrator
+
+  - id: meta-ads
+    file: agents/meta-ads.md
+    role: specialist
+    tags: [Facebook, Instagram, Meta, funil, criativo]
+
+  - id: google-ads
+    file: agents/google-ads.md
+    role: specialist
+    tags: [Google, Search, Display, PMax, Shopping]
+
+  - id: youtube-ads
+    file: agents/youtube-ads.md
+    role: specialist
+    tags: [YouTube, vídeo, pre-roll, VSL, TrueView]
+
+  - id: tiktok-ads
+    file: agents/tiktok-ads.md
+    role: specialist
+    tags: [TikTok, UGC, spark-ads, viral, criativo]
+
+  - id: linkedin-ads
+    file: agents/linkedin-ads.md
+    role: specialist
+    tags: [LinkedIn, B2B, account-based, sponsored]
+
+  - id: native-ads
+    file: agents/native-ads.md
+    role: specialist
+    tags: [nativo, taboola, outbrain, advertorial, conteúdo]
+
+  - id: email-marketing
+    file: agents/email-marketing.md
+    role: specialist
+    tags: [email, automação, segmentação, deliverability]
+
+  - id: seo-specialist
+    file: agents/seo-specialist.md
+    role: specialist
+    tags: [SEO, orgânico, backlinks, conteúdo, técnico]
+
+  - id: influencer-specialist
+    file: agents/influencer-specialist.md
+    role: specialist
+    tags: [influencer, UGC, micro, nano, partnership]
+
+  - id: affiliate-specialist
+    file: agents/affiliate-specialist.md
+    role: specialist
+    tags: [afiliado, performance, comissão, rede]
+
+  - id: media-buyer
+    file: agents/media-buyer.md
+    role: specialist
+    tags: [mídia, negociação, programático, CPM, placement]
+
+  - id: creative-strategist
+    file: agents/creative-strategist.md
+    role: specialist
+    tags: [criativo, conceito, hook, script, ângulo]
+
+  - id: analytics-specialist
+    file: agents/analytics-specialist.md
+    role: specialist
+    tags: [analytics, atribuição, ROAS, CAC, LTV]
+
+  - id: funnel-optimizer
+    file: agents/funnel-optimizer.md
+    role: specialist
+    tags: [funil, CRO, landing-page, A/B, otimização]
+
+  - id: retention-ads
+    file: agents/retention-ads.md
+    role: specialist
+    tags: [retargeting, retenção, upsell, recuperação]
+
+  - id: growth-hacker
+    file: agents/growth-hacker.md
+    role: specialist
+    tags: [growth, viral, produto, aquisição, loop]
+
+tasks:
+  - id: campaign-audit
+    file: tasks/campaign-audit.md
+    description: Auditoria de campanha existente
+
+  - id: campaign-setup
+    file: tasks/campaign-setup.md
+    description: Setup completo de nova campanha
+
+  - id: creative-brief
+    file: tasks/creative-brief.md
+    description: Brief de criativo para anúncio
+
+workflows:
+  - id: full-funnel-launch
+    file: workflows/full-funnel-launch.md
+    description: Lançamento de funil completo com tráfego
+
+commands:
+  /audit: Auditoria de campanhas ativas
+  /setup: Setup de nova campanha do zero
+  /creative: Brief de criativo para anúncio
+  /optimize: Otimização de campanha existente
+  /scale: Estratégia de escala de campanha vencedora

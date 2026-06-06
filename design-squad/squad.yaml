@@ -1,0 +1,53 @@
+name: Design Squad
+version: 1.0.0
+description: 8 especialistas em UX/UI e design systems para criar experiências excepcionais
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: design
+
+agents:
+  - id: design-chief
+    file: agents/design-chief.md
+    role: orchestrator
+
+  - id: ux-researcher
+    file: agents/ux-researcher.md
+    role: specialist
+    tags: [pesquisa, usuário, insights, testes, entrevistas]
+
+  - id: product-designer
+    file: agents/product-designer.md
+    role: specialist
+    tags: [produto, fluxo, wireframe, protótipo, UX]
+
+  - id: ui-designer
+    file: agents/ui-designer.md
+    role: specialist
+    tags: [interface, visual, componentes, estética, UI]
+
+  - id: design-system
+    file: agents/design-system.md
+    role: specialist
+    tags: [sistema-de-design, tokens, componentes, consistência]
+
+  - id: motion-designer
+    file: agents/motion-designer.md
+    role: specialist
+    tags: [animação, micro-interações, transições, motion]
+
+  - id: brand-designer
+    file: agents/brand-designer.md
+    role: specialist
+    tags: [identidade, logo, guidelines, branding-visual]
+
+  - id: accessibility
+    file: agents/accessibility.md
+    role: specialist
+    tags: [acessibilidade, WCAG, inclusão, contraste, ARIA]
+
+commands:
+  /audit: Auditoria de UX/UI de produto existente
+  /wireframe: Criação de wireframes para fluxo específico
+  /design-review: Revisão de design contra princípios
+  /system: Criação ou expansão de design system

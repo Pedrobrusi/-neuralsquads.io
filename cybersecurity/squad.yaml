@@ -1,0 +1,109 @@
+name: Cybersecurity Squad
+version: 1.0.0
+description: 15 especialistas em segurança ofensiva e defensiva
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: sec
+
+orchestrator: sec-chief
+
+agents:
+  - id: sec-chief
+    file: agents/sec-chief.md
+    role: orchestrator
+
+  - id: pentester
+    file: agents/pentester.md
+    role: specialist
+    tags: [pentest, ofensivo, vulnerabilidade, exploração]
+
+  - id: threat-analyst
+    file: agents/threat-analyst.md
+    role: specialist
+    tags: [ameaça, inteligência, threat-intel, CTI]
+
+  - id: incident-responder
+    file: agents/incident-responder.md
+    role: specialist
+    tags: [incidente, resposta, forense, DFIR]
+
+  - id: cloud-security
+    file: agents/cloud-security.md
+    role: specialist
+    tags: [cloud, AWS, Azure, GCP, IAM, misconfiguration]
+
+  - id: appsec
+    file: agents/appsec.md
+    role: specialist
+    tags: [aplicação, OWASP, SAST, DAST, code-review]
+
+  - id: soc-analyst
+    file: agents/soc-analyst.md
+    role: specialist
+    tags: [SOC, monitoramento, SIEM, alerta, detecção]
+
+  - id: red-teamer
+    file: agents/red-teamer.md
+    role: specialist
+    tags: [red-team, adversário, simulação, APT]
+
+  - id: blue-teamer
+    file: agents/blue-teamer.md
+    role: specialist
+    tags: [blue-team, defesa, hardening, proteção]
+
+  - id: network-security
+    file: agents/network-security.md
+    role: specialist
+    tags: [rede, firewall, IDS, IPS, segmentação]
+
+  - id: cryptographer
+    file: agents/cryptographer.md
+    role: specialist
+    tags: [criptografia, PKI, TLS, chaves, algoritmos]
+
+  - id: grc-specialist
+    file: agents/grc-specialist.md
+    role: specialist
+    tags: [GRC, compliance, ISO27001, SOC2, LGPD, GDPR]
+
+  - id: malware-analyst
+    file: agents/malware-analyst.md
+    role: specialist
+    tags: [malware, reversão, análise, engenharia-reversa]
+
+  - id: osint-specialist
+    file: agents/osint-specialist.md
+    role: specialist
+    tags: [OSINT, reconhecimento, inteligência-aberta]
+
+  - id: devsecops
+    file: agents/devsecops.md
+    role: specialist
+    tags: [DevSecOps, pipeline, SAST, DAST, secrets, shift-left]
+
+tasks:
+  - id: security-assessment
+    file: tasks/security-assessment.md
+    description: Avaliação de segurança de sistema ou aplicação
+
+  - id: threat-model
+    file: tasks/threat-model.md
+    description: Modelagem de ameaças STRIDE/PASTA
+
+  - id: incident-response
+    file: tasks/incident-response.md
+    description: Plano de resposta a incidente
+
+workflows:
+  - id: pentest-workflow
+    file: workflows/pentest-workflow.md
+    description: Workflow completo de pentest
+
+commands:
+  /assess: Avaliação de segurança de sistema
+  /threat-model: Modelagem de ameaças
+  /pentest: Iniciar fluxo de pentest
+  /incident: Resposta a incidente
+  /harden: Recomendações de hardening

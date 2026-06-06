@@ -1,0 +1,70 @@
+name: Claude Code Mastery
+version: 1.0.0
+description: 8 especialistas em Claude Code e AIOS para maximizar produtividade de desenvolvimento
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: code
+
+agents:
+  - id: code-chief
+    file: agents/code-chief.md
+    role: orchestrator
+    description: Roteia tarefas de código para o especialista ideal
+
+  - id: architect
+    file: agents/architect.md
+    role: specialist
+    tags: [arquitetura, design, padrões, estrutura, sistemas]
+
+  - id: debugger
+    file: agents/debugger.md
+    role: specialist
+    tags: [debug, erro, rastreamento, análise, fix]
+
+  - id: tester
+    file: agents/tester.md
+    role: specialist
+    tags: [testes, TDD, cobertura, qualidade, automação]
+
+  - id: reviewer
+    file: agents/reviewer.md
+    role: specialist
+    tags: [code-review, qualidade, boas-práticas, refactoring]
+
+  - id: optimizer
+    file: agents/optimizer.md
+    role: specialist
+    tags: [performance, otimização, profiling, escalabilidade]
+
+  - id: documenter
+    file: agents/documenter.md
+    role: specialist
+    tags: [documentação, API, README, exemplos, clareza]
+
+  - id: deployer
+    file: agents/deployer.md
+    role: specialist
+    tags: [deploy, CI/CD, infraestrutura, Docker, cloud]
+
+tasks:
+  - id: code-review
+    file: tasks/code-review.md
+    description: Revisão completa de código
+
+  - id: debug-session
+    file: tasks/debug-session.md
+    description: Sessão estruturada de debug
+
+workflows:
+  - id: feature-to-production
+    file: workflows/feature-to-production.md
+    description: Da especificação ao deploy em produção
+
+commands:
+  /build: Constrói feature do zero com arquitetura sólida
+  /debug: Sessão de debug estruturada
+  /review: Code review detalhado
+  /test: Escreve testes para código existente
+  /deploy: Plano de deploy e CI/CD
+  /docs: Gera documentação do código

@@ -1,0 +1,108 @@
+name: Brand Squad
+version: 1.0.0
+description: 15 especialistas em branding e posicionamento de marca
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: brand
+
+orchestrator: brand-chief
+
+agents:
+  - id: brand-chief
+    file: agents/brand-chief.md
+    role: orchestrator
+
+  - id: david-aaker
+    file: agents/david-aaker.md
+    role: specialist
+    tags: [brand-equity, identidade, extensão-de-marca, gestão]
+
+  - id: marty-neumeier
+    file: agents/marty-neumeier.md
+    role: specialist
+    tags: [diferenciação, brand-gap, zag, categoria]
+
+  - id: al-ries
+    file: agents/al-ries.md
+    role: specialist
+    tags: [posicionamento, mente-do-consumidor, foco, lei-da-liderança]
+
+  - id: jack-trout
+    file: agents/jack-trout.md
+    role: specialist
+    tags: [posicionamento, guerras-de-marketing, diferenciação]
+
+  - id: seth-godin
+    file: agents/seth-godin.md
+    role: specialist
+    tags: [purple-cow, tribos, permissão, remarkável]
+
+  - id: scott-bedbury
+    file: agents/scott-bedbury.md
+    role: specialist
+    tags: [Nike, Starbucks, brand-soul, emoção]
+
+  - id: wally-olins
+    file: agents/wally-olins.md
+    role: specialist
+    tags: [identidade-corporativa, branding-nacional, experiência]
+
+  - id: kevin-keller
+    file: agents/kevin-keller.md
+    role: specialist
+    tags: [customer-based-brand-equity, CBBE, ressonância]
+
+  - id: bernd-schmitt
+    file: agents/bernd-schmitt.md
+    role: specialist
+    tags: [experiência-de-marca, sensorial, emocional, cognitivo]
+
+  - id: jennifer-aaker
+    file: agents/jennifer-aaker.md
+    role: specialist
+    tags: [personalidade-de-marca, dimensões, autenticidade]
+
+  - id: laura-ries
+    file: agents/laura-ries.md
+    role: specialist
+    tags: [visual-hammer, branding-visual, ícones]
+
+  - id: marc-gobe
+    file: agents/marc-gobe.md
+    role: specialist
+    tags: [emotional-branding, sensorial, conexão-humana]
+
+  - id: rita-clifton
+    file: agents/rita-clifton.md
+    role: specialist
+    tags: [brand-value, intangíveis, futuro-da-marca]
+
+  - id: allen-adamson
+    file: agents/allen-adamson.md
+    role: specialist
+    tags: [brand-simple, clareza, foco, relevância]
+
+tasks:
+  - id: brand-audit
+    file: tasks/brand-audit.md
+    description: Auditoria completa de marca
+
+  - id: positioning-statement
+    file: tasks/positioning-statement.md
+    description: Cria declaração de posicionamento
+
+  - id: brand-identity
+    file: tasks/brand-identity.md
+    description: Define pilares de identidade de marca
+
+workflows:
+  - id: brand-strategy
+    file: workflows/brand-strategy.md
+    description: Estratégia de marca do zero ao posicionamento
+
+commands:
+  /audit: Auditoria de marca existente
+  /position: Cria ou refina posicionamento
+  /differentiate: Como se diferenciar em mercado saturado
+  /identity: Constrói pilares de identidade de marca

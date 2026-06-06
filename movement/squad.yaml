@@ -1,0 +1,64 @@
+name: Movement
+version: 1.0.0
+description: 7 especialistas em construção de comunidades, movimentos e tribos engajadas
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: movement
+
+orchestrator: movement-chief
+
+agents:
+  - id: movement-chief
+    file: agents/movement-chief.md
+    role: orchestrator
+
+  - id: community-builder
+    file: agents/community-builder.md
+    role: specialist
+    tags: [comunidade, engajamento, rituais, pertencimento]
+
+  - id: tribe-strategist
+    file: agents/tribe-strategist.md
+    role: specialist
+    tags: [tribo, identidade, linguagem, valores-compartilhados]
+
+  - id: activation-specialist
+    file: agents/activation-specialist.md
+    role: specialist
+    tags: [ativação, primeiros-passos, onboarding, habito]
+
+  - id: retention-community
+    file: agents/retention-community.md
+    role: specialist
+    tags: [retenção, LTV, engajamento-longo-prazo, churn]
+
+  - id: content-community
+    file: agents/content-community.md
+    role: specialist
+    tags: [conteúdo-UGC, geração-de-conteúdo, participação]
+
+  - id: movement-marketer
+    file: agents/movement-marketer.md
+    role: specialist
+    tags: [marketing-de-movimento, causa, propósito, advocacy]
+
+tasks:
+  - id: community-audit
+    file: tasks/community-audit.md
+    description: Auditoria de comunidade existente
+
+  - id: launch-community
+    file: tasks/launch-community.md
+    description: Plano de lançamento de nova comunidade
+
+workflows:
+  - id: movement-build
+    file: workflows/movement-build.md
+    description: Construção de movimento do zero
+
+commands:
+  /audit: Auditoria da comunidade atual
+  /launch: Plano de lançamento de comunidade
+  /engage: Estratégia de engajamento
+  /grow: Crescimento de membros

@@ -1,0 +1,93 @@
+name: Storytelling Squad
+version: 1.0.0
+description: 12 especialistas em narrativa, storytelling e comunicação persuasiva
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: story
+
+orchestrator: story-chief
+
+agents:
+  - id: story-chief
+    file: agents/story-chief.md
+    role: orchestrator
+
+  - id: joseph-campbell
+    file: agents/joseph-campbell.md
+    role: specialist
+    tags: [herói, jornada, mitologia, arquétipo, monomito]
+
+  - id: robert-mckee
+    file: agents/robert-mckee.md
+    role: specialist
+    tags: [roteiro, estrutura, conflito, arco, story]
+
+  - id: donald-miller
+    file: agents/donald-miller.md
+    role: specialist
+    tags: [storybrand, clareza, cliente-herói, vilão, guia]
+
+  - id: annette-simmons
+    file: agents/annette-simmons.md
+    role: specialist
+    tags: [storytelling-influência, 6-tipos, confiança]
+
+  - id: chip-heath
+    file: agents/chip-heath.md
+    role: specialist
+    tags: [made-to-stick, SUCCESs, ideia-pegajosa]
+
+  - id: michael-hauge
+    file: agents/michael-hauge.md
+    role: specialist
+    tags: [hollywood, transformação, identidade, essência]
+
+  - id: park-howell
+    file: agents/park-howell.md
+    role: specialist
+    tags: [business-of-story, ABT, act-of-transformation]
+
+  - id: shawn-callahan
+    file: agents/shawn-callahan.md
+    role: specialist
+    tags: [business-storytelling, micro-histórias, oral]
+
+  - id: kindra-hall
+    file: agents/kindra-hall.md
+    role: specialist
+    tags: [stories-that-stick, 4-tipos, identidade]
+
+  - id: matthew-dicks
+    file: agents/matthew-dicks.md
+    role: specialist
+    tags: [storyworthy, momentos, cambiar, presente]
+
+  - id: lisa-cron
+    file: agents/lisa-cron.md
+    role: specialist
+    tags: [story-genius, interno, want-vs-need, protagonista]
+
+tasks:
+  - id: brand-story
+    file: tasks/brand-story.md
+    description: História de marca do zero
+
+  - id: origin-story
+    file: tasks/origin-story.md
+    description: História de origem do fundador
+
+  - id: case-study-narrative
+    file: tasks/case-study-narrative.md
+    description: Case de cliente em formato de história
+
+workflows:
+  - id: story-campaign
+    file: workflows/story-campaign.md
+    description: Campanha completa baseada em narrativa
+
+commands:
+  /brand-story: Cria ou refina história de marca
+  /origin: Constrói história de origem do fundador
+  /pitch: Estrutura pitch usando storytelling
+  /case: Transforma case em narrativa convincente

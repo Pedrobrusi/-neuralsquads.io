@@ -1,0 +1,114 @@
+name: Hormozi Squad
+version: 1.0.0
+description: 16 especialistas no framework Hormozi para escalar negócios
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: hormozi
+
+orchestrator: hormozi-chief
+
+agents:
+  - id: hormozi-chief
+    file: agents/hormozi-chief.md
+    role: orchestrator
+    description: Diagnostica o problema e roteia para o especialista certo
+
+  - id: hormozi-offers
+    file: agents/hormozi-offers.md
+    role: specialist
+    tags: [grand-slam-offer, valor, diferenciação, irresistível]
+
+  - id: hormozi-leads
+    file: agents/hormozi-leads.md
+    role: specialist
+    tags: [aquisição, pipeline, lead-magnet, volume]
+
+  - id: hormozi-pricing
+    file: agents/hormozi-pricing.md
+    role: specialist
+    tags: [preço, valor percebido, ancoragem, willingness-to-pay]
+
+  - id: hormozi-closer
+    file: agents/hormozi-closer.md
+    role: specialist
+    tags: [vendas, CLOSER, objeções, fechamento]
+
+  - id: hormozi-retention
+    file: agents/hormozi-retention.md
+    role: specialist
+    tags: [LTV, churn, onboarding, satisfação]
+
+  - id: hormozi-scale
+    file: agents/hormozi-scale.md
+    role: specialist
+    tags: [escala, sistemas, plateau, crescimento]
+
+  - id: hormozi-models
+    file: agents/hormozi-models.md
+    role: specialist
+    tags: [modelo-de-negócio, unit-economics, margens, viabilidade]
+
+  - id: hormozi-content
+    file: agents/hormozi-content.md
+    role: specialist
+    tags: [conteúdo, orgânico, 100M-views, atenção]
+
+  - id: hormozi-ads
+    file: agents/hormozi-ads.md
+    role: specialist
+    tags: [tráfego-pago, ROAS, criativo, escala-de-anúncio]
+
+  - id: hormozi-launch
+    file: agents/hormozi-launch.md
+    role: specialist
+    tags: [lançamento, novo-produto, mercado, entrada]
+
+  - id: hormozi-hooks
+    file: agents/hormozi-hooks.md
+    role: specialist
+    tags: [hooks, atenção, viral, primeiros-segundos]
+
+  - id: hormozi-copy
+    file: agents/hormozi-copy.md
+    role: specialist
+    tags: [copy, conversão, offer-copy, direto]
+
+  - id: hormozi-audit
+    file: agents/hormozi-audit.md
+    role: specialist
+    tags: [auditoria, diagnóstico, gaps, oportunidades]
+
+  - id: hormozi-advisor
+    file: agents/hormozi-advisor.md
+    role: specialist
+    tags: [estratégia, mentoria, decisão, priorização]
+
+  - id: hormozi-workshop
+    file: agents/hormozi-workshop.md
+    role: specialist
+    tags: [workshop, evento, live, conversão-ao-vivo]
+
+tasks:
+  - id: offer-audit
+    file: tasks/offer-audit.md
+    description: Auditoria completa da oferta atual
+
+  - id: business-diagnosis
+    file: tasks/business-diagnosis.md
+    description: Diagnóstico do negócio com value equation
+
+  - id: scale-roadmap
+    file: tasks/scale-roadmap.md
+    description: Roadmap para próximo nível de receita
+
+workflows:
+  - id: offer-build
+    file: workflows/offer-build.md
+    description: Constrói Grand Slam Offer do zero
+
+commands:
+  /diagnose: Diagnostica o problema principal do negócio
+  /offer: Constrói ou melhora a oferta
+  /scale: Cria plano para escalar receita
+  /audit: Auditoria completa de alguma área

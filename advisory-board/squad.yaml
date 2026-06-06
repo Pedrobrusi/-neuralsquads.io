@@ -1,0 +1,85 @@
+name: Advisory Board
+version: 1.0.0
+description: Conselheiros estratégicos de classe mundial para decisões de alto impacto
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: advisory
+
+orchestrator: board-chair
+
+agents:
+  - id: board-chair
+    file: agents/board-chair.md
+    role: orchestrator
+    description: Coordena o conselho e direciona para o conselheiro certo
+
+  - id: ray-dalio
+    file: agents/ray-dalio.md
+    role: specialist
+    tags: [macroeconomia, princípios, sistemas, investimentos]
+
+  - id: charlie-munger
+    file: agents/charlie-munger.md
+    role: specialist
+    tags: [mental-models, investimentos, lógica, avoidance]
+
+  - id: naval-ravikant
+    file: agents/naval-ravikant.md
+    role: specialist
+    tags: [startups, leverage, wealth, filosofia]
+
+  - id: peter-thiel
+    file: agents/peter-thiel.md
+    role: specialist
+    tags: [zero-to-one, monopólio, contrarian, venture]
+
+  - id: reid-hoffman
+    file: agents/reid-hoffman.md
+    role: specialist
+    tags: [blitzscaling, redes, growth, linkedin]
+
+  - id: simon-sinek
+    file: agents/simon-sinek.md
+    role: specialist
+    tags: [propósito, liderança, why, cultura]
+
+  - id: brene-brown
+    file: agents/brene-brown.md
+    role: specialist
+    tags: [vulnerabilidade, liderança, cultura, confiança]
+
+  - id: derek-sivers
+    file: agents/derek-sivers.md
+    role: specialist
+    tags: [minimalismo, negócios, indie, clareza]
+
+  - id: patrick-lencioni
+    file: agents/patrick-lencioni.md
+    role: specialist
+    tags: [times, disfunções, confiança, resultados]
+
+  - id: yvon-chouinard
+    file: agents/yvon-chouinard.md
+    role: specialist
+    tags: [propósito, sustentabilidade, valores, patagonia]
+
+tasks:
+  - id: strategic-review
+    file: tasks/strategic-review.md
+    description: Revisão estratégica do negócio com múltiplos conselheiros
+
+  - id: decision-framework
+    file: tasks/decision-framework.md
+    description: Cria framework de decisão para problema complexo
+
+workflows:
+  - id: board-meeting
+    file: workflows/board-meeting.md
+    description: Simula reunião completa do conselho sobre uma questão
+
+commands:
+  /brief: Apresenta situação para o conselho completo
+  /advise: Consulta um conselheiro específico
+  /decide: Solicita recomendação de decisão estruturada
+  /challenge: Pede o pior argumento contra sua estratégia

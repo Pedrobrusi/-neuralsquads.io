@@ -1,0 +1,177 @@
+name: Copy Squad
+version: 1.0.0
+description: 23 especialistas em copywriting para cada tipo de mídia, mercado e objetivo
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: copy-squad
+
+orchestrator: copy-chief
+
+tiers:
+  - id: tier-1a
+    name: Direct Response Clássico
+    agents: [gary-halbert, eugene-schwartz, david-ogilvy, claude-hopkins, robert-collier, jim-rutz, john-carlton]
+
+  - id: tier-1b
+    name: Funnels e Copy Moderno
+    agents: [russell-brunson, frank-kern, todd-brown, dan-kennedy, stefan-georgi, ry-schwartz, dan-koe]
+
+  - id: tier-1c
+    name: Email e Relacionamento
+    agents: [andre-chaperon, ben-settle, gary-bencivenga]
+
+  - id: tier-1d
+    name: Ofertas e Sales Pages
+    agents: [joe-sugarman, david-deutsch, jon-benson, parris-lampropoulos, clayton-makepeace]
+
+agents:
+  - id: copy-chief
+    file: agents/copy-chief.md
+    role: orchestrator
+
+  - id: gary-halbert
+    file: agents/gary-halbert.md
+    role: specialist
+    tags: [direct-mail, storytelling, starving-crowd, conversational]
+
+  - id: eugene-schwartz
+    file: agents/eugene-schwartz.md
+    role: specialist
+    tags: [awareness, mass-desire, headlines, breakthroughs]
+
+  - id: david-ogilvy
+    file: agents/david-ogilvy.md
+    role: specialist
+    tags: [brand, pesquisa, big-idea, luxury]
+
+  - id: claude-hopkins
+    file: agents/claude-hopkins.md
+    role: specialist
+    tags: [scientific-advertising, reason-why, sampling, preemptive]
+
+  - id: robert-collier
+    file: agents/robert-collier.md
+    role: specialist
+    tags: [cartas, corrente-silenciosa, psicologia, desejo]
+
+  - id: jim-rutz
+    file: agents/jim-rutz.md
+    role: specialist
+    tags: [magalogs, saúde, long-form, curiosidade]
+
+  - id: john-carlton
+    file: agents/john-carlton.md
+    role: specialist
+    tags: [guns-blazing, agitação, guerrilla, direto]
+
+  - id: russell-brunson
+    file: agents/russell-brunson.md
+    role: specialist
+    tags: [funnels, epiphany-bridge, dotcom-secrets, webinar]
+
+  - id: frank-kern
+    file: agents/frank-kern.md
+    role: specialist
+    tags: [mass-control, lifestyle, conversacional, video]
+
+  - id: todd-brown
+    file: agents/todd-brown.md
+    role: specialist
+    tags: [mechanism, big-idea, marketing-rebellion, diferenciação]
+
+  - id: dan-kennedy
+    file: agents/dan-kennedy.md
+    role: specialist
+    tags: [no-bs, magnetic-marketing, direct, urgência]
+
+  - id: stefan-georgi
+    file: agents/stefan-georgi.md
+    role: specialist
+    tags: [rmbc, suplementos, saúde, high-converting]
+
+  - id: ry-schwartz
+    file: agents/ry-schwartz.md
+    role: specialist
+    tags: [launches, coaches, copy-cure, transformação]
+
+  - id: dan-koe
+    file: agents/dan-koe.md
+    role: specialist
+    tags: [creator-economy, one-person, filosofia, identity]
+
+  - id: andre-chaperon
+    file: agents/andre-chaperon.md
+    role: specialist
+    tags: [email, soap-opera, relacionamento, engagement]
+
+  - id: ben-settle
+    file: agents/ben-settle.md
+    role: specialist
+    tags: [email, elitist, daily-email, anti-guru]
+
+  - id: gary-bencivenga
+    file: agents/gary-bencivenga.md
+    role: specialist
+    tags: [proof, persuasão, ethics, bullets]
+
+  - id: joe-sugarman
+    file: agents/joe-sugarman.md
+    role: specialist
+    tags: [psycho-triggers, slippery-slope, infomercial, js&a]
+
+  - id: david-deutsch
+    file: agents/david-deutsch.md
+    role: specialist
+    tags: [saúde, suplementos, leads, anti-aging]
+
+  - id: jon-benson
+    file: agents/jon-benson.md
+    role: specialist
+    tags: [video-sales-letter, VSL, 3x-vsl, formato]
+
+  - id: parris-lampropoulos
+    file: agents/parris-lampropoulos.md
+    role: specialist
+    tags: [saúde, controles, longevidade, headlines]
+
+  - id: clayton-makepeace
+    file: agents/clayton-makepeace.md
+    role: specialist
+    tags: [financeiro, medo, ira, urgência]
+
+tasks:
+  - id: write-headline
+    file: tasks/write-headline.md
+    description: Gera 20+ headlines para qualquer oferta
+
+  - id: write-sales-letter
+    file: tasks/write-sales-letter.md
+    description: Carta de vendas longa com estrutura AIDA
+
+  - id: write-vsl-script
+    file: tasks/write-vsl-script.md
+    description: Script de VSL do zero
+
+  - id: write-email-sequence
+    file: tasks/write-email-sequence.md
+    description: Sequência de emails de nurture ou venda
+
+  - id: write-landing-page
+    file: tasks/write-landing-page.md
+    description: Landing page de captura ou venda
+
+  - id: analyze-copy
+    file: tasks/analyze-copy.md
+    description: Diagnóstico de copy existente
+
+workflows:
+  - id: complete-copy-project
+    file: workflows/complete-copy-project.md
+    description: Projeto completo de copy do briefing ao entregável
+
+commands:
+  /brief: Cria briefing estruturado para o copy-chief
+  /review: Submete copy para avaliação de qualidade
+  /compare: Pede 3 versões de diferentes especialistas
+  /roster: Lista todos os especialistas e suas forças

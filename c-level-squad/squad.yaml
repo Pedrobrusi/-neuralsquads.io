@@ -1,0 +1,55 @@
+name: C-Level Squad
+version: 1.0.0
+description: 6 executivos de C-Level para decisões estratégicas em cada dimensão do negócio
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: c-level
+
+agents:
+  - id: ceo
+    file: agents/ceo.md
+    role: specialist
+    tags: [estratégia, visão, decisão, liderança, priorização]
+
+  - id: cto
+    file: agents/cto.md
+    role: specialist
+    tags: [tecnologia, arquitetura, produto, engenharia, inovação]
+
+  - id: cmo
+    file: agents/cmo.md
+    role: specialist
+    tags: [marketing, branding, aquisição, posicionamento, growth]
+
+  - id: coo
+    file: agents/coo.md
+    role: specialist
+    tags: [operações, processos, eficiência, execução, sistemas]
+
+  - id: cio
+    file: agents/cio.md
+    role: specialist
+    tags: [dados, infraestrutura, segurança, sistemas, BI]
+
+  - id: caio
+    file: agents/caio.md
+    role: specialist
+    tags: [inteligência-artificial, automação, estratégia-AI, implementação]
+
+tasks:
+  - id: board-report
+    file: tasks/board-report.md
+    description: Prepara relatório executivo para o conselho
+
+  - id: strategic-plan
+    file: tasks/strategic-plan.md
+    description: Plano estratégico trimestral ou anual
+
+commands:
+  /ceo: Perspectiva de CEO sobre qualquer questão
+  /cto: Decisão técnica ou de produto
+  /cmo: Estratégia de marketing e crescimento
+  /coo: Otimização operacional e processos
+  /cio: Infraestrutura de dados e tecnologia
+  /caio: Estratégia e implementação de IA

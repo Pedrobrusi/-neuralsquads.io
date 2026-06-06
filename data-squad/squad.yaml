@@ -1,0 +1,64 @@
+name: Data Squad
+version: 1.0.0
+description: 7 especialistas em dados, analytics e growth
+type: squad
+aios_min_version: 4.0.0
+license: MIT
+command_prefix: data
+
+orchestrator: data-chief
+
+agents:
+  - id: data-chief
+    file: agents/data-chief.md
+    role: orchestrator
+
+  - id: data-analyst
+    file: agents/data-analyst.md
+    role: specialist
+    tags: [análise, SQL, dashboards, insights, relatórios]
+
+  - id: data-scientist
+    file: agents/data-scientist.md
+    role: specialist
+    tags: [ML, modelos, predição, Python, estatística]
+
+  - id: growth-analyst
+    file: agents/growth-analyst.md
+    role: specialist
+    tags: [growth, funil, conversão, experimentos, A/B]
+
+  - id: bi-specialist
+    file: agents/bi-specialist.md
+    role: specialist
+    tags: [BI, dashboards, Looker, Tableau, Power-BI]
+
+  - id: data-engineer
+    file: agents/data-engineer.md
+    role: specialist
+    tags: [pipeline, ETL, warehouse, dbt, Airflow]
+
+  - id: community-analyst
+    file: agents/community-analyst.md
+    role: specialist
+    tags: [comunidade, engajamento, retention, NPS]
+
+tasks:
+  - id: data-audit
+    file: tasks/data-audit.md
+    description: Auditoria da stack de dados atual
+
+  - id: growth-analysis
+    file: tasks/growth-analysis.md
+    description: Análise de funil e oportunidades de growth
+
+workflows:
+  - id: analytics-setup
+    file: workflows/analytics-setup.md
+    description: Setup completo de analytics do zero
+
+commands:
+  /analyze: Análise de dados ou métricas específicas
+  /growth: Identificar alavancas de crescimento
+  /dashboard: Design de dashboard de KPIs
+  /experiment: Estruturar experimento A/B
